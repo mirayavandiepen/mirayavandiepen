@@ -1,14 +1,22 @@
-### Hey there <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
+### Hey, I'm Miraya <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25" alt="Wave"/>
 
-I’m [**Miraya**](https://www.mirayavandiepen.com), a design engineer based in Germany.
+I'm a **Senior Design Engineer** based in Germany with 4+ years of experience.
 
-I design and build products end to end, with a focus on useful software, clear interfaces, thoughtful interactions, and the small details that make a product feel right. Most projects are built with React, Next.js, TypeScript, Tailwind CSS, and Motion.
+I work across product, design and engineering. I care about building software that's genuinely useful, easy to understand and enjoyable to use. From the first product decision to the last interaction in production.
 
-There are more than 100 public repos here, and privately.. probably well over 200 at this point.
+Currently freelancing at [diepen.ai](https://diepen.ai) and open to new roles and projects.
 
-#### Fun facts
+#### What I care about
 
-- I don’t like coffee or tea
-- I have 2 cats, Simba and Milo
-- Demon Slayer is my favorite anime
-- Hobbies: drawing and building random things
+- Understanding the problem before building the solution.
+- Making complex products simple without limiting their capabilities.
+- Taking ownership beyond design or code.
+- Caring about accessibility, performance and every interaction.
+- Building systems that make future work easier.
+- Being curious, collaborative and open to feedback.
+
+#### What I work with
+
+React, Next.js, TypeScript, Tailwind CSS, Motion and AI-assisted development.
+
+You'll find a mix of open-source components, interaction experiments and things I built out of curiosity.
