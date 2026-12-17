@@ -15,8 +15,4 @@ Currently freelancing at [diepen.ai](https://diepen.ai) and open to new roles an
 - Building systems that make future work easier.
 - Being curious, collaborative and open to feedback.
 
-#### What I work with
-
-React, Next.js, TypeScript, Tailwind CSS, Motion and AI-assisted development.
-
 You'll find a mix of open-source components, interaction experiments and things I built out of curiosity.
