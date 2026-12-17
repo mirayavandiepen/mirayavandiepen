@@ -14,5 +14,3 @@ Currently freelancing at [diepen.ai](https://diepen.ai) and open to new roles an
 - Caring about accessibility, performance and every interaction.
 - Building systems that make future work easier.
 - Being curious, collaborative and open to feedback.
-
-You'll find a mix of open-source components, interaction experiments and things I built out of curiosity.
